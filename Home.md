@@ -48,6 +48,45 @@ I'm Hariteja Chintakunta, a QA Engineer with 12 years of experience, mostly in P
 
 **Run it:** `mvn test` (use `-Denv=uat` to run against UAT)
 
+## My real-time experience and projects
+
+I have 12 years of experience in QA, mostly in PEGA testing. These are the real projects I worked on for clients. They are different from the three capstone frameworks above — I built those to learn automation; these are the live projects I tested at work.
+
+### Healthfirst — PEGA migration (Perficient India, Jan 2026 – Present)
+
+- **Role:** Senior Technical Consultant, Pega Test Lead (team of 8), Hyderabad (Hybrid).
+- **Work:** Testing the migration of 18 Healthfirst applications from AWS to PEGA Cloud in 4 months, with 8 go-lives.
+
+### Trimont — Appian testing (Maantic, Aug 2024 – Dec 2025)
+
+- **Role:** Appian Test Lead (team of 8).
+- **Work:** Tested VendReq and Appraisal Vendor Request for commercial real estate finance. Tools: Azure DevOps, HP Quality Center; also tested SharePoint integrations.
+
+### United Fleet Management and Kornerstone BlueSky (Maantic, Jun 2023 – Jul 2024)
+
+- **Role:** Pega Test Lead.
+- **Work:** Tested the BlueSky platform for nationwide commercial vehicle leasing.
+
+### Kornerstone Administrative Services — BlueSky (Maantic, Aug 2022 – Jun 2023)
+
+- **Role:** Pega Test Lead.
+- **Work:** Tested the BlueSky platform for automotive finance — vehicle service contracts, claims processing, and customer retention.
+
+### NSW Strata Hub (Coforge / NSW Department, May 2021 – Jul 2022)
+
+- **Role:** Business Analyst and PEGA QA Lead (team of 4).
+- **Work:** Strata Hub and SIC Enhancements on PEGA 8.6, covering 83,000 strata schemes.
+
+### Erste Bank, Germany (Capgemini, Sep 2020 – May 2021)
+
+- **Role:** Pega Test Lead.
+- **Work:** Tested a Guarantee processing application on PEGA 8.4.
+
+### Vodafone, AIG, FedEx, Cotiviti (Virtusa, Mar 2014 – Sep 2020)
+
+- **Roles:** Manual tester, PEGA tester, Senior QA Engineer.
+- **Work:** Vodafone (UK telecom, manual testing, 3 years); AIG (PEGA testing for insurance claims, with AWS, databases, and API testing); FedEx (PEGA testing for courier services); Cotiviti (Senior QA Engineer, healthcare, PEGA testing with QTP and Selenium).
+
 ## What I learned
 
 - How to build a framework from scratch, not just write single tests.
